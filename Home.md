@@ -37,43 +37,6 @@ A sofőr fél, a busz késni fog, több ember nem szállhat fel. Csatlakozz te i
 4.	A kis iskolás(ok): csoportokban mozognak, és gyorsan szedik lábukat, de kevés élet és páncél jellemzi őket (akár 1 lövés is végez velük)
 5.	Az öltönyös fickó (boss): Megnövelt extra páncél és élet, de kimért, lassú mozgás
 
-## **Használati esetek**
-
-![hasznalatieset](uploads/a79c48004e14f8a1434ece9cfe71b43a/hasznalatieset.PNG)
-
-## **Use Case diagram**
-
-![use_case](uploads/2827c569d2c5cc8740937d587b318b3a/use_case.png)
-
-## **Osztálydiagram**
-
-![UML](uploads/9af7c0f70e6fa04d347ce2d36c6e87c3/UML.PNG)
-
-## **Mockup**
-
-### **Pályák**
-![map01](uploads/9450b4909cb80e485b4b644df06dfd8f/map01.PNG)
-
-![map02](uploads/83b680cae7a471c7da244c96e82ee82e/map02.PNG)
-
-![map03](uploads/948ff1713d8ae02a7b5477aa0bb41c66/map03.PNG)
-
-![map04](uploads/0b6ba01d5f82ac168ca4be275150b371/map04.PNG)
-
-![map05](uploads/946dafd9c768bdf2957847fd7af96f36/map05.PNG)
-
-### **Tornyok**
-![towerplacement](uploads/9311cc219f2683da47042ce861d65ac5/towerplacement.PNG)
-
-![enemy+wrongplacement](uploads/486b1dd0b651a0da8001682b97b71b95/enemy+wrongplacement.PNG)
-
-![upgrade](uploads/f03583e2d2f400076d00cb9086e1971e/upgrade.PNG)
-
-### **Menük**
-![homepage](uploads/c5c5f811aad559a971da16856fd40892/homepage.PNG)
-
-![pause](uploads/e156d24e4e4c8b6f8ee9090f3c3db721/pause.PNG)
-
 
 
 
